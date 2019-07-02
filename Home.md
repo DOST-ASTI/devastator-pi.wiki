@@ -1,4 +1,4 @@
-# Home
+# Devastator-Pi
 
 A basic autonavigation robot using ROS, RPI and an arduino powered robot.
 
