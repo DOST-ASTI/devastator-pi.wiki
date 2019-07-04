@@ -11,14 +11,14 @@ The following installs a lite version of ROS Kinetic (No GUI) taken from the [RO
 
 
 ## Prerequisites
-* Follow the instrutions on `setup-pi` to connect to your raspberry pi (headless).
+Follow the instrutions on `setup-pi` to connect to your raspberry pi (headless).
 
 ## Setup ROS repositories
 This is a headless installation of ROS Kinetic on the raspberry pi hence it must be connected to a network with internet access.
 
 1. Install `dirmngr`
 ```
-$ sudo apt install dirmngr
+sudo apt install dirmngr
 ```
 2. Setup keys
 ```
