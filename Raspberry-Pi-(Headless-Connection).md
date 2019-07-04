@@ -29,7 +29,7 @@ network={
 6. In your workstation PC with ssh installed. Access the raspberry-pi using the default credentials:
 ```
 username:pi
-password:raspberrypi
+password:raspberry
 ```
 
 7. You can now configure the raspberry-pi to your liking!
