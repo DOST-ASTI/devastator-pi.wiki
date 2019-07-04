@@ -4,8 +4,7 @@
 
 1. Download Raspbian Lite from the [Raspbian Website](https://www.raspberrypi.org/downloads/raspbian/). 
     
-Note: 
-This project was tested against Raspbian Stretch, however the latest stable release Raspbian Buster should also work.
+###### Note: This project was tested against Raspbian Stretch, however the latest stable release Raspbian Buster should also work.
 
 2. Install the image on an SD Card. You can find the relevant detailed instructions [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
 
